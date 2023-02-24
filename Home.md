@@ -1,0 +1,3 @@
+知识点: AppRegistry是js运行所有React Native应用的入口. 
+
+应用程序根组件需要通过AppRegistry.registerComponent()注册之后,原生系统才可以加载应用的bundle包并且触发AppRegistry.runApplication来运行应用.
