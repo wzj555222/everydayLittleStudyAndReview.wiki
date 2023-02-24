@@ -2,13 +2,13 @@ import {AppRegistry, LogBox} from 'react-native';
 import App from './App';
 import {name as appName} from './app.json';
 
-AppRegistry.registerComponent(appName, () => App);
-==========================================================
+AppRegistry.registerComponent(appName, () => App);  
+
 所有新创建的rn项目,初始入口都是app.js文件.
 
 如果要修改入口文件, 只需要修改index.js即可
 
-===================================================
+===================================================  
 
 知识点: AppRegistry是js运行所有React Native应用的入口. 
 
